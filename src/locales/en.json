@@ -1,0 +1,84 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "retry": "Retry",
+    "errorOccurred": "Oops! Something went wrong",
+    "seeAll": "See all",
+    "free": "Free",
+    "search": "Search",
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "auth": {
+    "welcome": "Welcome",
+    "welcomeSub": "Login to explore Phu Quoc",
+    "email": "Email",
+    "emailPlaceholder": "email@example.com",
+    "password": "Password",
+    "passwordPlaceholder": "••••••••",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "registerNow": "Register now",
+    "loginError": "Login error",
+    "demoInfo": "Demo account: demo@phuquoc.vn / password"
+  },
+  "home": {
+    "greeting": "Hello, {{name}} 👋",
+    "guest": "Guest",
+    "title": "Phu Quoc",
+    "subtitle": "Pearl Island",
+    "searchPlaceholder": "Search places, hotels...",
+    "featured": "Featured",
+    "featuredSub": "Places you must visit",
+    "nearby": "Nearby",
+    "nearbySub": "Save travel time",
+    "categories": "Categories"
+  },
+  "explore": {
+    "title": "Explore",
+    "searchPlaceholder": "Search places...",
+    "all": "All",
+    "noResults": "No results found",
+    "noResultsSub": "No places match \"{{search}}\""
+  },
+  "booking": {
+    "title": "Booking",
+    "loginRequired": "Login Required",
+    "loginRequiredSub": "Please login to see and manage your booking list.",
+    "loginButton": "Login Now",
+    "emptyTitle": "No bookings yet",
+    "emptySub": "You haven't made any bookings. Start exploring Phu Quoc now!",
+    "exploreNow": "Explore places",
+    "bookNow": "Book Now"
+  },
+  "profile": {
+    "title": "Profile",
+    "notLoggedIn": "Hello there!",
+    "loginSub": "Login to save favorites and get deals from Phu Quoc Travel",
+    "registerNew": "Create new account",
+    "trips": "Trips",
+    "reviews": "Reviews",
+    "favorites": "Favorites",
+    "menu": {
+      "favorites": "Favorite Places",
+      "notifications": "Notifications",
+      "darkMode": "Dark Mode",
+      "language": "Language",
+      "settings": "Settings",
+      "help": "Help & Support"
+    }
+  },
+  "placeDetail": {
+    "about": "About",
+    "openingHours": "Opening Hours",
+    "amenities": "Amenities",
+    "map": "Map",
+    "freeWifi": "Free Wifi",
+    "reviews": "Reviews"
+  }
+}

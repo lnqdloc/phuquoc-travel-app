@@ -1,0 +1,84 @@
+{
+  "common": {
+    "loading": "Đang tải...",
+    "retry": "Thử lại",
+    "errorOccurred": "Oops! Có lỗi xảy ra",
+    "seeAll": "Xem tất cả",
+    "free": "Miễn phí",
+    "search": "Tìm kiếm",
+    "back": "Quay lại",
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "confirm": "Xác nhận",
+    "login": "Đăng nhập",
+    "register": "Đăng ký",
+    "logout": "Đăng xuất"
+  },
+  "auth": {
+    "welcome": "Xin chào",
+    "welcomeSub": "Đăng nhập để khám phá Phú Quốc",
+    "email": "Email",
+    "emailPlaceholder": "email@example.com",
+    "password": "Mật khẩu",
+    "passwordPlaceholder": "••••••••",
+    "forgotPassword": "Quên mật khẩu?",
+    "noAccount": "Chưa có tài khoản?",
+    "registerNow": "Đăng ký ngay",
+    "loginError": "Lỗi đăng nhập",
+    "demoInfo": "Tài khoản demo: demo@phuquoc.vn / password"
+  },
+  "home": {
+    "greeting": "Xin chào, {{name}} 👋",
+    "guest": "Khách",
+    "title": "Phú Quốc",
+    "subtitle": "Đảo Ngọc",
+    "searchPlaceholder": "Tìm địa điểm, khách sạn...",
+    "featured": "Nổi bật",
+    "featuredSub": "Những địa điểm không thể bỏ qua",
+    "nearby": "Gần bạn",
+    "nearbySub": "Tiết kiệm thời gian di chuyển",
+    "categories": "Danh mục"
+  },
+  "explore": {
+    "title": "Khám phá",
+    "searchPlaceholder": "Tìm địa điểm...",
+    "all": "Tất cả",
+    "noResults": "Không tìm thấy kết quả",
+    "noResultsSub": "Không có địa điểm nào phù hợp với \"{{search}}\""
+  },
+  "booking": {
+    "title": "Đặt chỗ",
+    "loginRequired": "Yêu cầu đăng nhập",
+    "loginRequiredSub": "Vui lòng đăng nhập để xem và quản lý danh sách các đặt chỗ của bạn.",
+    "loginButton": "Đăng nhập ngay",
+    "emptyTitle": "Chưa có đặt chỗ nào",
+    "emptySub": "Bạn chưa thực hiện bất kỳ đặt chỗ nào. Hãy bắt đầu khám phá Phú Quốc ngay!",
+    "exploreNow": "Khám phá địa điểm",
+    "bookNow": "Đặt chỗ ngay"
+  },
+  "profile": {
+    "title": "Hồ sơ",
+    "notLoggedIn": "Chào bạn!",
+    "loginSub": "Đăng nhập để lưu địa điểm yêu thích và nhận ưu đãi từ Phú Quốc Travel",
+    "registerNew": "Đăng ký tài khoản mới",
+    "trips": "Chuyến đi",
+    "reviews": "Đánh giá",
+    "favorites": "Yêu thích",
+    "menu": {
+      "favorites": "Địa điểm yêu thích",
+      "notifications": "Thông báo",
+      "darkMode": "Chế độ tối",
+      "language": "Ngôn ngữ",
+      "settings": "Cài đặt",
+      "help": "Trợ giúp & Hỗ trợ"
+    }
+  },
+  "placeDetail": {
+    "about": "Giới thiệu",
+    "openingHours": "Giờ mở cửa",
+    "amenities": "Tiện ích",
+    "map": "Bản đồ",
+    "freeWifi": "Wifi miễn phí",
+    "reviews": "Đánh giá"
+  }
+}
